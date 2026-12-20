@@ -6,7 +6,7 @@ services:
     working_dir: /app
     init: true
     volumes:
-      - ./inputs:/inputs
+      - ./safe-inputs:/inputs
       - ./outputs:/outputs
       - huggingface-cache:/cache/huggingface
       - torch-cache:/cache/torch
